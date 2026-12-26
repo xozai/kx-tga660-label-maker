@@ -5,6 +5,8 @@ up to six names and numbers, check the preview, and download a 3MF for Bambu
 Studio. Everything runs in your browser: names and numbers never leave your
 device, and the app stores nothing unless you save a design file.
 
+**Use it here: <https://xozai.github.io/kx-tga660-label-maker/>**
+
 The product is two printed parts:
 
 - a **sleeve** that clips onto the handset (fixed; `public/sleeve-curved-v2.stl`)
